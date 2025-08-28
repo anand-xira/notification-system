@@ -1,0 +1,21 @@
+{
+  "name": "workers",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsc -b && node ./dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/nodemailer": "^7.0.1",
+    "bullmq": "^5.58.2",
+    "dotenv": "^17.2.1",
+    "nodemailer": "^7.0.5",
+    "typescript": "^5.9.2"
+  }
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"mail-service.d.ts","sourceRoot":"","sources":["../../src/services/mail-service.ts"],"names":[],"mappings":"AAGA,UAAU,OAAO;IACf,EAAE,EAAE,MAAM,CAAC;IACX,QAAQ,EAAE,MAAM,CAAC;IACjB,MAAM,EAAE,MAAM,CAAC;IACf,OAAO,EAAE,MAAM,CAAC;IAChB,IAAI,EAAE,MAAM,CAAC;CACd;AAED,eAAO,MAAM,QAAQ,GAAU,MAAM,OAAO;;;;;;EAwB3C,CAAC"}
